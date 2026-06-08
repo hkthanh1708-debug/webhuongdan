@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cẩm Nang Tân Sinh Viên FPTU</title>
+    <style>
+        /* CSS: Giao diện và màu sắc */
+        :root {
+            --fpt-orange: #F26F21;
+            --dark-gray: #333333;
+            --light-bg: #f9f9f9;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: var(--dark-gray);
+            background-color: var(--light-bg);
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background-color: var(--fpt-orange);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        header h1 { margin: 0; font-size: 2.5rem; }
+        header p { font-size: 1.2rem; opacity: 0.9; margin-top: 10px; }
+
+        nav {
+            background-color: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark-gray);
+            font-weight: bold;
+            padding: 8px 16px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        nav a:hover {
+            background-color: var(--fpt-orange);
+            color: white;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        .system-card {
+            background: white;
+            border-radius: 10px;
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-top: 5px solid var(--fpt-orange);
+        }
+
+        .system-card h2 {
+            color: var(--fpt-orange);
+            margin-top: 0;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+
+        .feature-list {
+            padding-left: 20px;
+        }
+
+        .feature-list li { margin-bottom: 10px; }
+
+        .btn {
+            display: inline-block;
+            background-color: var(--fpt-orange);
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: var(--dark-gray);
+            color: white;
+            margin-top: 40px;
+        }
+
+        /* Lệnh CSS để ảnh to và căn giữa khung */
+        .centered-large-image {
+            display: block;        /* Ép ảnh thành một khối riêng biệt */
+            margin: 20px auto;     /* Phép thuật giúp ảnh tự động ra giữa */
+            width: 95%;            /* Kéo ảnh to ra chiếm 95% không gian của khung chứa nó */
+            max-width: 800px;      /* Giới hạn độ to tối đa để ảnh không bị vỡ nét */
+            height: auto;          /* Giữ đúng tỷ lệ ảnh, không bị méo */
+            border-radius: 8px;    /* Bo góc cho mềm mại */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.15); /* Thêm bóng đổ 3D */
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="header-container">
+            <img src="logo.jpg" alt="Logo FPTU" class="header-logo">
+            
+            <div class="header-text">
+                <h1>Hướng Dẫn Sử Dụng Nền Tảng FPTU</h1>
+                <p>Tài liệu giúp tân sinh viên làm chủ FAP, EduNext và FLM</p>
+            </div>
+        </div>
+    </header>
+
+    <nav>
+        <a href="#fap">Hệ thống FAP</a>
+        <a href="#edunext">EduNext</a>
+        <a href="#flm">Hệ thống FLM</a>
+    </nav>
+
+    <div class="container">
+        <section id="fap" class="system-card">
+            <h2>1. FAP (FPT Academic Portal)</h2>
+            <p>FAP là cổng thông tin đào tạo cốt lõi. Nơi bạn sẽ kiểm tra lịch học, điểm danh và kết quả học tập hàng ngày.</p>
+            <h3>Các tính năng chính bạn cần biết:</h3>
+            <ul class="feature-list">
+                <li>
+                    <strong>Xem lịch học (Schedule):</strong> Cách đọc lịch học, xác định phòng học và cơ sở.
+                    <img src="1.jpg" alt="" class="centered-large-image">
+                    <strong>Sau khi ấn vào dòng 1 thì sẽ hiện ra lịch học như này.
+                    <img src="2.jpg" alt="" class="centered-large-image">
+                </li>
+                <li>
+                    <strong>Điểm danh (Attendance):</strong> Kiểm tra tình trạng vắng mặt (Tối đa được vắng 20% tổng số buổi).
+                    <img src="3.jpg" alt="" class="centered-large-image">
+                    <strong>Sau khi ấn vào dòng 1 thì sẽ hiện ra lịch học như này.
+                    <img src="4.jpg" alt="" class="centered-large-image">
+                </li>
+                <li>
+                    <strong>Xem điểm (Grade):</strong> Theo dõi điểm thành phần, điểm thi cuối kỳ và status Pass/Fail.
+                    <img src="5.jpg" alt="" class="centered-large-image">
+                    <strong>Sau khi ấn vào dòng 1 thì sẽ hiện ra lịch học như này.
+                    <img src="6.jpg" alt="" class="centered-large-image">
+                </li>
+                <li>
+                    <strong>Nộp học phí (Pay tuition fees):</strong> Đóng tiền mỗi kì hoặc các khoản phí khác.
+                    <img src="7.jpg" alt="" class="centered-large-image">
+                    <strong>Sau khi ấn vào dòng 1 thì sẽ hiện ra lịch học như này(ở đây do tụi mình chưa tới kì đóng tiền nên chưa thể hướng dẫn tiếp được á hihi).
+                    <img src="8.jpg" alt="" class="centered-large-image">
+                </li>
+            </ul>
+            <p><em>Mẹo nhỏ:</em> Các bạn hãy đăng nhập FAP ít nhất 1 lần mỗi ngày để không bỏ lỡ thông báo đổi phòng học hay nghỉ học đột xuất từ giảng viên.</p>
+            <a href="https://fap.fpt.edu.vn" target="_blank" class="btn">Truy cập FAP</a>
+        </section>
+
+        <section id="edunext" class="system-card">
+            <h2>2. Nền tảng EduNext</h2>
+            <p>EduNext là nền tảng học tập theo phương pháp kiến tạo (Constructivism). Bạn sẽ dùng nó chủ yếu để thảo luận nhóm và đánh giá chéo.</p>
+            <h3>Hướng dẫn sử dụng cơ bản:</h3>
+            <ul class="feature-list">
+                <li><strong>Tham gia slot học:</strong> Cách vào đúng lớp, đúng bài học theo yêu cầu của giảng viên.</li>
+                <li><strong>Thảo luận nhóm:</strong> Cách trả lời câu hỏi vào khung chat nhóm, đính kèm file tài liệu.</li>
+                <li><strong>Vote/Đánh giá (Teammate Evaluation):</strong> Hướng dẫn cách chấm điểm sao cho thành viên trong nhóm dựa trên mức độ đóng góp (rất quan trọng, ảnh hưởng trực tiếp đến điểm quá trình).</li>
+            </ul>
+            <p><em>Lưu ý:</em> Hệ thống EduNext sẽ tự động khóa chức năng Vote khi hết thời gian, hãy tranh thủ vote ngay trong lớp học.</p>
+            <a href="https://edunext.fpt.edu.vn" target="_blank" class="btn">Truy cập EduNext</a>
+        </section>
+
+        <section id="flm" class="system-card">
+            <h2>3. FLM (FPT Learning Material)</h2>
+            <p>FLM là kho lưu trữ tài liệu học tập chính thức của trường. Giảng viên sẽ lấy đề cương và giáo trình từ đây.</p>
+            <h3>Cách khai thác FLM hiệu quả:</h3>
+            <ul class="feature-list">
+                <li><strong>Xem Syllabus (Đề cương môn học):</strong> Xem chi tiết môn học này học về cái gì, yêu cầu phần mềm gì, sách giáo trình tên là gì.</li>
+                <li><strong>Tải tài liệu (Materials):</strong> Tải slide bài giảng, file thực hành, hoặc project mẫu chuẩn của trường.</li>
+                <li><strong>Trọng số điểm:</strong> Xem môn học này điểm Assignment chiếm bao nhiêu %, điểm Final (cuối kỳ) chiếm bao nhiêu %.</li>
+            </ul>
+            <a href="https://flm.fpt.edu.vn" target="_blank" class="btn">Truy cập FLM</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>© 2026 - Dự án hướng dẫn tân sinh viên FPT. Chúc các bạn học tập tốt!</p>
+    </footer>
+
+</body>
+</html>
